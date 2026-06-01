@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@600;800;900&family=Playfair+Display:ital,wght@1,700;1,900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #F5F0E5;
+    --ink: #0F0F0F;
+    --red: #E55B3C;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #000;
+    position: relative;
+  }
+  .stage {
+    position: absolute; inset: 0;
+    background: url('file:///Users/edouardmourin/Projects/personal-brand/skills/carousel/output/preprod-006/images/slide-1.png') center/cover no-repeat;
+  }
+  /* dark vignette top + bottom for text legibility */
+  .stage::after {
+    content: ''; position: absolute; inset: 0;
+    background:
+      linear-gradient(180deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.15) 25%, rgba(0,0,0,0) 45%, rgba(0,0,0,0) 60%, rgba(0,0,0,0.55) 100%);
+    pointer-events: none;
+  }
+  /* corner equerres */
+  .corner {
+    position: absolute;
+    width: 64px; height: 64px;
+    border-color: var(--red);
+    border-style: solid;
+    border-width: 0;
+  }
+  .corner.tl { top: 48px; left: 48px; border-top-width: 4px; border-left-width: 4px; }
+  .corner.tr { top: 48px; right: 48px; border-top-width: 4px; border-right-width: 4px; }
+  .corner.bl { bottom: 48px; left: 48px; border-bottom-width: 4px; border-left-width: 4px; }
+  .corner.br { bottom: 48px; right: 48px; border-bottom-width: 4px; border-right-width: 4px; }
+
+  /* frame technique text */
+  .frame-text {
+    position: absolute;
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--cream);
+    z-index: 5;
+  }
+  .frame-text.tl { top: 72px; left: 132px; }
+  .frame-text.tr { top: 72px; right: 132px; }
+  .frame-text.bl { bottom: 72px; left: 132px; }
+  .frame-text.br { bottom: 72px; right: 132px; }
+
+  /* headline block — title near top */
+  .headline {
+    position: absolute;
+    top: 142px;
+    left: 0; right: 0;
+    text-align: center;
+    z-index: 4;
+    padding: 0 80px;
+  }
+  .title {
+    font-family: 'Anton', 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    font-size: 152px;
+    line-height: 0.92;
+    letter-spacing: 0.005em;
+    color: var(--cream);
+    text-transform: uppercase;
+    text-shadow: 0 4px 24px rgba(0,0,0,0.6);
+  }
+  .title .accent { color: var(--red); }
+
+  /* caption block — bottom */
+  .caption-block {
+    position: absolute;
+    left: 0; right: 0;
+    bottom: 168px;
+    text-align: center;
+    z-index: 4;
+    padding: 0 80px;
+  }
+  .caption {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 60px;
+    color: var(--cream);
+    text-shadow: 0 3px 18px rgba(0,0,0,0.7);
+  }
+  .caption .accent {
+    color: var(--red);
+    font-style: italic;
+    font-weight: 900;
+  }
+</style>
+</head>
+<body>
+  <div class="stage"></div>
+
+  <div class="corner tl"></div>
+  <div class="corner tr"></div>
+  <div class="corner bl"></div>
+  <div class="corner br"></div>
+
+  <div class="frame-text tl">@ceasar.ia</div>
+  <div class="frame-text tr">01 / 06</div>
+  <div class="frame-text bl">CEASAR.IA &nbsp;•&nbsp; 3 SKILLS DESIGN</div>
+  <div class="frame-text br">SWIPE →</div>
+
+  <div class="headline">
+    <div class="title">Claude est <span class="accent">nul</span><br/>en design.</div>
+  </div>
+  <div class="caption-block">
+    <div class="caption"><span class="accent">3 skills</span> pour fix ça.</div>
+  </div>
+</body>
+</html>

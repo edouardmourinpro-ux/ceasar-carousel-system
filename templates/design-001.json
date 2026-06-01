@@ -1,0 +1,209 @@
+{
+  "design_id": "design-001",
+  "source_url": "https://instagram.com/p/DW1WZmhFFWa/",
+  "extracted_at": "2026-05-18",
+  "global": {
+    "mood": "Éditorial premium — photo lifestyle naturelle pour hook/outro, slides info en carte cream sur fond noir profond, gros titre serif élégant et accents orange/coral éclatants pour les liens",
+    "colors": {
+      "background": "#000000",
+      "primary_text": "#1A1A1A",
+      "secondary_text": "#FFFFFF",
+      "accent": "#E8553A"
+    },
+    "fonts": {
+      "title": { "family_estimate": "Modern editorial serif (Saol Display / GT Sectra / Canela style)", "weight": "bold", "transform": null },
+      "body": { "family_estimate": "Clean sans-serif (Inter / Söhne style)", "weight": "regular", "transform": null }
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "type": "hook",
+      "background": { "type": "image", "description": "Photo lifestyle plein cadre — homme allongé décontracté dans un champ de fleurs jaunes, ciel bleu, lumière naturelle douce, ambiance libre et joyeuse" },
+      "has_image": true,
+      "image": {
+        "position": "full",
+        "size": "full",
+        "style": "Photo réaliste lifestyle, lumière naturelle dorée, sujet humain allongé bras écartés dans un champ fleuri, ambiance freedom/spring/optimiste, cinématique"
+      },
+      "text_on_image_treatment": {
+        "type": "none",
+        "color": null,
+        "opacity": null
+      },
+      "text_blocks": [
+        {
+          "role": "caption",
+          "position": { "vertical": "top", "horizontal": "center" },
+          "size_relative": "s",
+          "alignment": "center",
+          "color_role": "secondary_text",
+          "transform": "none"
+        },
+        {
+          "role": "title",
+          "position": { "vertical": "center", "horizontal": "center" },
+          "size_relative": "xl",
+          "alignment": "center",
+          "color_role": "secondary_text",
+          "transform": "none"
+        },
+        {
+          "role": "caption",
+          "position": { "vertical": "bottom", "horizontal": "center" },
+          "size_relative": "s",
+          "alignment": "center",
+          "color_role": "secondary_text",
+          "transform": "none"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "content",
+      "background": { "type": "color", "description": "Noir profond uni — carte cream en bas pour le contenu (~bottom 45%)" },
+      "has_image": true,
+      "image": {
+        "position": "top",
+        "size": "half",
+        "style": "Composition flat-lay de 2 screenshots (un document texte + un mockup d'interface) reliés par une flèche dessinée à la main blanche/cream, style moodboard digital, screenshots flottants sans cadre"
+      },
+      "text_on_image_treatment": {
+        "type": "solid_box",
+        "color": "#F5EFE3",
+        "opacity": 1.0
+      },
+      "text_blocks": [
+        {
+          "role": "title",
+          "position": { "vertical": "bottom", "horizontal": "left" },
+          "size_relative": "l",
+          "alignment": "left",
+          "color_role": "primary_text",
+          "transform": "none"
+        },
+        {
+          "role": "body",
+          "position": { "vertical": "bottom", "horizontal": "left" },
+          "size_relative": "m",
+          "alignment": "left",
+          "color_role": "primary_text",
+          "transform": "none"
+        },
+        {
+          "role": "caption",
+          "position": { "vertical": "bottom", "horizontal": "left" },
+          "size_relative": "s",
+          "alignment": "left",
+          "color_role": "accent",
+          "transform": "none"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "content",
+      "background": { "type": "color", "description": "Noir profond uni — carte cream en bas (~bottom 45%)" },
+      "has_image": true,
+      "image": {
+        "position": "top",
+        "size": "half",
+        "style": "Flat-lay de screenshots flottants reliés par flèche dessinée — doc + mockup d'interface produit, style moodboard digital"
+      },
+      "text_on_image_treatment": {
+        "type": "solid_box",
+        "color": "#F5EFE3",
+        "opacity": 1.0
+      },
+      "text_blocks": [
+        { "role": "title", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "l", "alignment": "left", "color_role": "primary_text", "transform": "none" },
+        { "role": "body", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "m", "alignment": "left", "color_role": "primary_text", "transform": "none" },
+        { "role": "caption", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "s", "alignment": "left", "color_role": "accent", "transform": "none" }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "content",
+      "background": { "type": "color", "description": "Même template — noir + carte cream" },
+      "has_image": true,
+      "image": {
+        "position": "top",
+        "size": "half",
+        "style": "Flat-lay de screenshots + flèche manuscrite, style moodboard"
+      },
+      "text_on_image_treatment": {
+        "type": "solid_box",
+        "color": "#F5EFE3",
+        "opacity": 1.0
+      },
+      "text_blocks": [
+        { "role": "title", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "l", "alignment": "left", "color_role": "primary_text", "transform": "none" },
+        { "role": "body", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "m", "alignment": "left", "color_role": "primary_text", "transform": "none" },
+        { "role": "caption", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "s", "alignment": "left", "color_role": "accent", "transform": "none" }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "content",
+      "background": { "type": "color", "description": "Même template — noir + carte cream" },
+      "has_image": true,
+      "image": {
+        "position": "top",
+        "size": "half",
+        "style": "Flat-lay de screenshots + flèche manuscrite, style moodboard"
+      },
+      "text_on_image_treatment": {
+        "type": "solid_box",
+        "color": "#F5EFE3",
+        "opacity": 1.0
+      },
+      "text_blocks": [
+        { "role": "title", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "l", "alignment": "left", "color_role": "primary_text", "transform": "none" },
+        { "role": "body", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "m", "alignment": "left", "color_role": "primary_text", "transform": "none" },
+        { "role": "caption", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "s", "alignment": "left", "color_role": "accent", "transform": "none" }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "content",
+      "background": { "type": "color", "description": "Même template — noir + carte cream" },
+      "has_image": true,
+      "image": {
+        "position": "top",
+        "size": "half",
+        "style": "Flat-lay de screenshots + flèche manuscrite, style moodboard"
+      },
+      "text_on_image_treatment": {
+        "type": "solid_box",
+        "color": "#F5EFE3",
+        "opacity": 1.0
+      },
+      "text_blocks": [
+        { "role": "title", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "l", "alignment": "left", "color_role": "primary_text", "transform": "none" },
+        { "role": "body", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "m", "alignment": "left", "color_role": "primary_text", "transform": "none" },
+        { "role": "caption", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "s", "alignment": "left", "color_role": "accent", "transform": "none" }
+      ]
+    },
+    {
+      "index": 7,
+      "type": "outro",
+      "background": { "type": "image", "description": "Même photo lifestyle plein cadre que slide 1 — cohérence visuelle hook/outro (bookending)" },
+      "has_image": true,
+      "image": {
+        "position": "full",
+        "size": "full",
+        "style": "Même photo lifestyle/freedom que la slide 1 — sujet allongé dans champ fleuri, ciel bleu, ambiance optimiste"
+      },
+      "text_on_image_treatment": {
+        "type": "none",
+        "color": null,
+        "opacity": null
+      },
+      "text_blocks": [
+        { "role": "caption", "position": { "vertical": "top", "horizontal": "center" }, "size_relative": "s", "alignment": "center", "color_role": "secondary_text", "transform": "none" },
+        { "role": "title", "position": { "vertical": "center", "horizontal": "center" }, "size_relative": "xl", "alignment": "center", "color_role": "secondary_text", "transform": "none" },
+        { "role": "caption", "position": { "vertical": "bottom", "horizontal": "center" }, "size_relative": "s", "alignment": "center", "color_role": "secondary_text", "transform": "none" }
+      ]
+    }
+  ]
+}

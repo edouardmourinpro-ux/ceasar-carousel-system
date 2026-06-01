@@ -1,0 +1,107 @@
+{
+  "design_id": "design-002",
+  "source_url": "https://www.instagram.com/p/DX9Pazlkm5b/",
+  "extracted_at": "2026-05-19",
+  "global": {
+    "mood": "Éditorial premium agence — typographie lourde mixée (sans condensed + italic serif), layouts modulaires asymétriques, mini-bannières rouges récurrentes en labels, palette cream/red/black avec mockups photo lifestyle",
+    "colors": {
+      "background": "#EFE9DD",
+      "primary_text": "#0F0F0F",
+      "secondary_text": "#3A3A3A",
+      "accent": "#E22A2A"
+    },
+    "fonts": {
+      "title": { "family_estimate": "Druk Wide Bold / Tungsten (heavy condensed sans-serif)", "weight": "900", "transform": "uppercase" },
+      "body": { "family_estimate": "Inter / Helvetica Neue", "weight": "500", "transform": "uppercase" }
+    }
+  },
+  "slides": [
+    {
+      "index": 1,
+      "type": "hook",
+      "background": { "type": "color", "description": "Vert olive foncé #2D3B23" },
+      "has_image": true,
+      "image": { "position": "bottom", "size": "half", "style": "rendu 3D photoréaliste — personnages cubiques colorés expressifs, lumière studio dramatique cinéma" },
+      "text_on_image_treatment": { "type": "none", "color": null, "opacity": null },
+      "text_blocks": [
+        { "role": "subtitle", "position": { "vertical": "top", "horizontal": "left" }, "size_relative": "m", "alignment": "left", "color_role": "primary_text", "transform": "italic" },
+        { "role": "title", "position": { "vertical": "center", "horizontal": "left" }, "size_relative": "xl", "alignment": "left", "color_role": "primary_text", "transform": "none" },
+        { "role": "caption", "position": { "vertical": "center", "horizontal": "left" }, "size_relative": "xl", "alignment": "left", "color_role": "accent", "transform": "italic" }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "content",
+      "background": { "type": "color", "description": "Cream #EFE9DD" },
+      "has_image": true,
+      "image": { "position": "bottom", "size": "half", "style": "mockup d'interface (Canva/dashboard) photoréaliste avec layers visibles, propre éditorial" },
+      "text_on_image_treatment": { "type": "none", "color": null, "opacity": null },
+      "text_blocks": [
+        { "role": "title", "position": { "vertical": "top", "horizontal": "left" }, "size_relative": "xl", "alignment": "left", "color_role": "primary_text", "transform": "uppercase" },
+        { "role": "label", "position": { "vertical": "top", "horizontal": "right" }, "size_relative": "s", "alignment": "left", "color_role": "primary_text", "transform": "uppercase" },
+        { "role": "body", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "s", "alignment": "left", "color_role": "primary_text", "transform": "uppercase" }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "content",
+      "background": { "type": "color", "description": "Cream #EFE9DD" },
+      "has_image": true,
+      "image": { "position": "center", "size": "half", "style": "screenshot stylé interface terminal/JSON sombre, mockup éditorial premium" },
+      "text_on_image_treatment": { "type": "none", "color": null, "opacity": null },
+      "text_blocks": [
+        { "role": "label", "position": { "vertical": "top", "horizontal": "left" }, "size_relative": "s", "alignment": "left", "color_role": "primary_text", "transform": "uppercase" },
+        { "role": "caption", "position": { "vertical": "center", "horizontal": "center" }, "size_relative": "s", "alignment": "left", "color_role": "primary_text", "transform": "uppercase" },
+        { "role": "title", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "xl", "alignment": "left", "color_role": "primary_text", "transform": "uppercase" }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "content",
+      "background": { "type": "color", "description": "Cream #EFE9DD" },
+      "has_image": true,
+      "image": { "position": "top", "size": "half", "style": "mockup dashboard/workflow + photo grid produits de marque, ambiance pro éditoriale" },
+      "text_on_image_treatment": { "type": "none", "color": null, "opacity": null },
+      "text_blocks": [
+        { "role": "title", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "xl", "alignment": "left", "color_role": "primary_text", "transform": "uppercase" }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "content",
+      "background": { "type": "color", "description": "Cream #EFE9DD" },
+      "has_image": true,
+      "image": { "position": "center", "size": "full", "style": "grid modulaire de cartes numérotées avec icônes rondes rouges + screenshots produit/UI à l'intérieur + rangée de tuiles statistiques en bas" },
+      "text_on_image_treatment": { "type": "none", "color": null, "opacity": null },
+      "text_blocks": [
+        { "role": "title", "position": { "vertical": "top", "horizontal": "center" }, "size_relative": "l", "alignment": "center", "color_role": "primary_text", "transform": "uppercase" },
+        { "role": "subtitle", "position": { "vertical": "top", "horizontal": "center" }, "size_relative": "m", "alignment": "center", "color_role": "accent", "transform": "italic" }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "outro",
+      "background": { "type": "color", "description": "Cream #EFE9DD" },
+      "has_image": true,
+      "image": { "position": "right", "size": "half", "style": "photographie produit lifestyle premium — packaging marqué, ambiance studio claire, équipe en hoodies de marque" },
+      "text_on_image_treatment": { "type": "none", "color": null, "opacity": null },
+      "text_blocks": [
+        { "role": "title", "position": { "vertical": "center", "horizontal": "left" }, "size_relative": "xl", "alignment": "left", "color_role": "primary_text", "transform": "uppercase" },
+        { "role": "label", "position": { "vertical": "top", "horizontal": "right" }, "size_relative": "s", "alignment": "left", "color_role": "primary_text", "transform": "uppercase" },
+        { "role": "body", "position": { "vertical": "bottom", "horizontal": "left" }, "size_relative": "s", "alignment": "left", "color_role": "primary_text", "transform": "uppercase" }
+      ]
+    },
+    {
+      "index": 7,
+      "type": "transition",
+      "background": { "type": "color", "description": "Rouge vif #E22A2A" },
+      "has_image": false,
+      "image": null,
+      "text_on_image_treatment": { "type": "none", "color": null, "opacity": null },
+      "text_blocks": [
+        { "role": "title", "position": { "vertical": "center", "horizontal": "center" }, "size_relative": "xl", "alignment": "center", "color_role": "primary_text", "transform": "uppercase" },
+        { "role": "body", "position": { "vertical": "bottom", "horizontal": "center" }, "size_relative": "s", "alignment": "center", "color_role": "primary_text", "transform": "none" }
+      ]
+    }
+  ]
+}
